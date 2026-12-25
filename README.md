@@ -18,11 +18,10 @@ and payments, lab orders, inventory and reporting. Role-based access for admins,
 doctors, receptionists and patients.
 *Node.js · JavaScript · HTML/CSS · PostgreSQL*
 
-**🌾 AgriCare — Farm Management App**
-A farm management application that helps farmers and landowners manage their
-agricultural land, crops, expenses, irrigation, harvesting and day-to-day farm
-operations in one place.
-*Node.js · JavaScript · HTML/CSS*
+**🌾 AgriCare — Farm Management Android App**
+An Android app that helps farmers and landowners manage their agricultural land,
+crops, expenses, irrigation, harvesting and day-to-day farm operations in one place.
+*Android · Mobile App*
 
 **🏫 School Management SaaS (in progress)**
 A multi-tenant platform where each school gets its own site: class chat, homework,
